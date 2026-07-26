@@ -1,7 +1,8 @@
 ---
-title: Creating docs and frontmatter
+title: related categories
 ---
-This is an example doc. Docs are Markdown files inside the `content/` directory.
+This is for all of the cake recipes that I have.
+Many of the recipes have been passed down from family members and have been tweaked by me [[Cakes]]
 
 ---
 
