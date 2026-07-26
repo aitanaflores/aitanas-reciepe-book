@@ -1,9 +1,9 @@
 ---
-title: Template for Knowledge Base Docs Websites
+title: Aitanas-Reciepe-Book
 ---
 ## The index page
 
-This is the index page (`content/index.md`) of your knowledge base docs. It serves as the home page for your website.
+This is the first page to show all of the reciepes that I have collected from family, pintrest and tiktok. 
 
 ## Editing pages
 
