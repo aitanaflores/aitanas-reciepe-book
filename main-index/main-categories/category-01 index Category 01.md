@@ -1,8 +1,8 @@
 ---
-title: A third example doc inside a folder
+title: A second example doc inside a folder
 ---
 This is an example doc. Docs are Markdown files inside the `content/` directory.
 
 ---
 
-Return to the [[content/index]]
+Return to the [[main-index/index]]
